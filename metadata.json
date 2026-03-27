@@ -1,0 +1,5 @@
+{
+  "name": "Monochrome Voice Chat",
+  "description": "A black and white themed voice chat application using Gemini Live API.",
+  "requestFramePermissions": ["microphone"]
+}
